@@ -121,5 +121,5 @@ Petal/Attribute/LockInHel=<c val="{#Colors/danger}">Vítimas vão ficar presas n
 Petal/Attribute/Controls=<c val="{#Colors/generic}">Controla:</c> {#Petals/{0:base}/FullName} ({#Rarities/{0:rarity}/{#Petals/{0:base}/Gender}/NameColored})
 Petal/Attribute/Broken=<c val="{#Colors/danger}">Quebrado.</c>
 Petal/Attribute/UndeadDuration=<c val="{#Colors/undead}">Zumbi:</c> {0:tooltipTime}
-Petal/Attribute/UnrevivableDuration=<c val="{#Colors/danger}">Irreavivável:</c> {0:tooltipTime}
+Petal/Attribute/UnrevivableDuration=<c val="{#Colors/danger}">Irrevivível:</c> {0:tooltipTime}
 Petal/Attribute/BodyDamageReduction=<c val="{#Colors/damage}">Dano Corporal:</c> -{0:perc}%
