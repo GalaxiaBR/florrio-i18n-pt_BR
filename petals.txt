@@ -97,7 +97,7 @@ Petals/yin_yang/Gender=Male
 
 Petals/web/Name=Teia
 Petals/web/FullName=Teia
-Petals/web/Description=É realmente pegajoso.
+Petals/web/Description=É bem pegajosa.
 Petals/web/Gender=Female
 
 Petals/honey/Name=Mel
@@ -538,3 +538,8 @@ Petals/triangle/Name=Triângulo
 Petals/triangle/FullName=Triângulo
 Petals/triangle/Description=Cada cópia dessa pétala equipada garante dano adicional à ela.
 Petals/triangle/Gender=Male
+
+Petals/electric_web/Name=Teia
+Petals/electric_web/FullName=Teia Elétrica
+Petals/electric_web/Description=É menos pegajosa, porém mais chocante.
+Petals/electric_web/Gender=Female
