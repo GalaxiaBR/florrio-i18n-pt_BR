@@ -541,5 +541,5 @@ Petals/triangle/Gender=Male
 
 Petals/electric_web/Name=Teia
 Petals/electric_web/FullName=Teia Elétrica
-Petals/electric_web/Description=É menos pegajosa, porém mais chocante.
+Petals/electric_web/Description=É menos pegajosa, porém mais eletrizante.
 Petals/electric_web/Gender=Female
