@@ -543,3 +543,7 @@ Petals/electric_web/Name=Teia
 Petals/electric_web/FullName=Teia Elétrica
 Petals/electric_web/Description=É menos pegajosa, porém mais chocante.
 Petals/electric_web/Gender=Female
+
+Petals/sacrifice/Name=Sacrifício
+Petals/sacrifice/FullName=Sacrifício de Sangue
+Petals/sacrifice/Description=Quando morrer, invocará um bicho para lutar de novo.<n/>O tipo de bicho depende de onde o sacrifício acontece.<n/>Não pode ser usado em áreas de bichos de baixa raridade.

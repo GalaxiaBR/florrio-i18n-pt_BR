@@ -83,6 +83,9 @@ Petal/Attribute/AttackRange=<c val="{#Colors/generic}">Alcance de ataque:</c> +{
 Petal/Attribute/Spawn={#Petal/Attribute/Spawn{0:1orN}}
 Petal/Attribute/Spawn1=<c val="{#Colors/generic}">Invoca:</c> {#Mobs/{1:base}/Name} ({#Rarities/{1:rarity}/{#Mobs/{1:base}/Gender}/NameColored})
 Petal/Attribute/SpawnN=<c val="{#Colors/generic}">Invoca:</c> {0}x {#Mobs/{1:base}/Name} ({#Rarities/{1:rarity}/{#Mobs/{1:base}/Gender}/NameColored})
+Petal/Attribute/SpawnRarity={#Petal/Attribute/SpawnRarity{0:1orN}}
+Petal/Attribute/SpawnRarity1=<c val="{#Colors/generic}">Invoca (raridade):</c> {#Rarities/{1}/NameColored}
+Petal/Attribute/SpawnRarityN=<c val="{#Colors/generic}">Invoca (raridade):</c> {0}x {#Rarities/{1}/NameColored}
 Petal/Attribute/Luck=<c val="{#Colors/generic}">Sorte:</c> +{0:tooltip}
 Petal/Attribute/MovementSpeed=<c val="{#Colors/generic}">Velocidade de movimento:</c> +{0:perc}%
 Petal/Attribute/HealBonus=<c val="{#Colors/heal}">Bônus de cura:</c> +{0:perc}%
@@ -123,3 +126,4 @@ Petal/Attribute/Broken=<c val="{#Colors/danger}">Quebrado.</c>
 Petal/Attribute/UndeadDuration=<c val="{#Colors/undead}">Zumbi:</c> {0:tooltipTime}
 Petal/Attribute/UnrevivableDuration=<c val="{#Colors/danger}">Irrevivível:</c> {0:tooltipTime}
 Petal/Attribute/BodyDamageReduction=<c val="{#Colors/damage}">Dano Corporal:</c> -{0:perc}%
+Petal/Attribute/PetalConsumedWhenUsed=<c val="{#Colors/danger}">Pétala é consumida quando usada.</c>
