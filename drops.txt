@@ -1,1 +1,1 @@
-Drops/map=Map
+Drops/map=Mapa
