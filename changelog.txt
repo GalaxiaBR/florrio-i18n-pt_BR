@@ -1,6 +1,9 @@
 # The format for this file is different
 # Date on a line by itself, then all entries for that date are prefixed by a TAB character.
 
+October 14th 2025
+	- Sorte agora afeta a raridade de bichos que aparecem em uma área novamente.
+
 February 23rd 2025
 	- Fábrica foi adicionada. Ainda tem mais coisas que precisam ser adicionadas, mas chegou a um ponto em que já pode ser jogada.
 
